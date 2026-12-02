@@ -15,8 +15,8 @@ from fastapi.templating import Jinja2Templates
 from fastapi import Request
 from pydantic import BaseModel, Field
 
-from agents.supervisor_test_2 import run_DSA_tutor_agent
-from services.code_executor import execute_python
+from agents.supervisor_test_3 import run_DSA_tutor_agent
+from services.code_executor_test import execute_python
 from schemas.requests import TutorRequest, ExecuteRequest
 
 BASE_DIR = Path(__file__).resolve().parent
